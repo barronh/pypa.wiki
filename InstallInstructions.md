@@ -1,6 +1,5 @@
-#summary Tells how to install pypa
-
-= pyPA Installation =
+pyPA Installation
+=================
 
 Known Platforms: 
  * Unix
@@ -8,8 +7,8 @@ Known Platforms:
  * Linux
 
 Requirements:
-* [http://python.org Python >=2.5]
-* [http://numpy.scipy.org NumPy >=1.2]
+* [Python >=2.5](http://python.org)
+* [NumPy >=1.2](http://numpy.scipy.org)
 * [YAML](http://www.yaml.org)
 * One of the below netcdf readers (in descending order of preference):
  * [netCDF4](http://code.google.com/p/netcdf4-python)
@@ -18,7 +17,7 @@ Requirements:
  * [pupynere](http://pypi.python.org/pypi/pupynere/)
 
 Instructions
- # [https://dawes.sph.unc.edu/trac/pyPA/changeset/HEAD/trunk?old_path=%2F&format=zip&filename=pyPA-src Download current source distribution]
+ # [Download current source distribution](https://dawes.sph.unc.edu/trac/pyPA/changeset/HEAD/trunk?old_path=%2F&format=zip&filename=pyPA-src)
  # unzip pyPA-`*`.zip -d pyPA-src
  # cd pyPA-src/trunk
  # python setup.py install
