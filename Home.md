@@ -2,8 +2,7 @@ Python-based Process Analysis (pypa) is designed to integrate process data from 
 
 To get started, see:
 * [Detailed Overview](DetailedOverview)
- * [DetailedOverview Detailed Overview]
- * [InstallInstructions Installation Instructions]
- * [UserGuide User Guide]
- * [Tutorials Tutorials]
- * [ConfigYaml Configuration Documentation]
+* [Installation Instructions](InstallInstructions)
+* [User Guide](UserGuide)
+* [Tutorials](Tutorials)
+* [Configuration Documentation](ConfigYaml)
