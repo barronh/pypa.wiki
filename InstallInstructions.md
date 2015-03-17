@@ -17,7 +17,7 @@ Requirements:
  * [pupynere](http://pypi.python.org/pypi/pupynere/)
 
 Instructions
- # [Download current source distribution](https://dawes.sph.unc.edu/trac/pyPA/changeset/HEAD/trunk?old_path=%2F&format=zip&filename=pyPA-src)
+ # [Download current source distribution](https://github.com/barronh/pypa/archive/master.zip)
  # unzip pyPA-`*`.zip -d pyPA-src
  # cd pyPA-src/trunk
  # python setup.py install
